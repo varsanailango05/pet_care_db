@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Editor settings
+.vscode/
+
+# Credentials and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Database backups
+pet_care_db_backup.sql
